@@ -41,7 +41,7 @@ Make sure to implement its methods, and that's it!
 Next, we can push the `TestState` we created. When you push a new `GameState` it will be added to a list allowing it to be invoked for tick/drawing updates.
 
 ```java
- manager.push(new TestState());
+manager.push(new TestState());
 ```
 
 Finally, we can start the game.
